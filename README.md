@@ -12,6 +12,6 @@ Built from a real daily English + Tamil workflow where a Tamil stickman survival
 ## Get the full pack
 Full version adds the agent skill (English + Tamil workflows), the Python renderer, templates, install guide and upload/QA checklist.
 
-**Buy here:** [PURCHASE_LINK_PLACEHOLDER]
+**Buy here:** [https://prakashfire4.gumroad.com/l/zmzxvu]
 
 Demo code in this repository is MIT licensed (see LICENSE). The full pack is sold under a commercial-use licence: make and monetise videos on your own channels; do not redistribute the pack.
