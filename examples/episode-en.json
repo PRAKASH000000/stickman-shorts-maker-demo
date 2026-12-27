@@ -1,0 +1,62 @@
+{
+  "title": "Could You Survive the Desert?",
+  "series": "Could You Survive?",
+  "language": "en",
+  "character": {
+    "scarf": "#d62828"
+  },
+  "scenes": [
+    {
+      "duration": 4,
+      "headline": "SURVIVE THE DESERT?",
+      "caption": "Could you survive one day in the desert?",
+      "pose": "wave",
+      "expression": "surprised",
+      "background": "sun"
+    },
+    {
+      "duration": 6,
+      "headline": "NOON HEAT",
+      "caption": "At noon the sand can pass sixty degrees. Walking burns your water fast.",
+      "pose": "walk",
+      "expression": "worried",
+      "background": "sun"
+    },
+    {
+      "duration": 6,
+      "headline": "SHADE FIRST",
+      "caption": "Smart move: rest in shade, move only at dawn and dusk.",
+      "pose": "sit",
+      "expression": "happy",
+      "background": "mountain"
+    },
+    {
+      "duration": 6,
+      "headline": "SIP, DON'T GULP",
+      "caption": "Sip small, often. Saving water until you collapse helps nobody.",
+      "pose": "stand",
+      "expression": "happy",
+      "background": "plain"
+    },
+    {
+      "duration": 6,
+      "headline": "NIGHT FALLS",
+      "caption": "Then night drops near freezing. The desert attacks twice.",
+      "pose": "think",
+      "expression": "worried",
+      "background": "mountain"
+    },
+    {
+      "duration": 6,
+      "headline": "YOU DECIDE",
+      "caption": "Lights far away. Walk now, or wait for dawn? Vote A or B!",
+      "pose": "point",
+      "expression": "surprised",
+      "background": "plain",
+      "vote": {
+        "a": "Walk to lights",
+        "b": "Wait for dawn"
+      }
+    }
+  ]
+}

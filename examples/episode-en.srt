@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,000
+Could you survive one day in the desert?
+
+2
+00:00:04,000 --> 00:00:10,000
+At noon the sand can pass sixty degrees. Walking burns your water fast.
+
+3
+00:00:10,000 --> 00:00:16,000
+Smart move: rest in shade, move only at dawn and dusk.
+
+4
+00:00:16,000 --> 00:00:22,000
+Sip small, often. Saving water until you collapse helps nobody.
+
+5
+00:00:22,000 --> 00:00:28,000
+Then night drops near freezing. The desert attacks twice.
+
+6
+00:00:28,000 --> 00:00:34,000
+Lights far away. Walk now, or wait for dawn? Vote A or B!
